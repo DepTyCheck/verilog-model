@@ -1,6 +1,7 @@
 {
   "ignore": [
     "**/thirdparty/**",
+    "**/found_issues/**/*.yaml",
     "**/.github/**",
     "**/ci/runner/tools-run/tests/**",
     "**/tests/**/*.json",

@@ -95,8 +95,7 @@ tools:
     build: |
       make -j$(nproc)
     install: |
-      echo $PWD
-      sudo stack install --allow-different-user --local-bin-path /usr/local/bin
+      sudo install -m 0755 bin/sv2v /usr/local/bin/sv2v
     version: sv2v --version
     commands:
       - run: sv2v -v {file}
