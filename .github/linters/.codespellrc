@@ -1,2 +1,3 @@
 [codespell]
 ignore-words-list = inout,InOut,contEx,NWO,IndexIn,YSE
+skip = found_issues/*,*/found_issues/*

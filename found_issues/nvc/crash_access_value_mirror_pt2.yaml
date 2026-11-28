@@ -8,7 +8,7 @@ issue_novelty: new
 matching_mode: whole
 regex: |
   \[.*] ..\/src\/util.c:.* signal_handler.lto_priv.0
-  \[.*] \(\/usr\/lib\/x86_64-linux-gnu\/libc.so.6\) 
+  \[.*] \(\/usr\/lib\/x86_64-linux-gnu\/libc.so.6\)\x20
   \[.*] ..\/src\/common.c:.* is_subprogram
   \[.*] \.\.\/src\/names\.c:.* resolve_selected_name
   \[.*] \.\.\/src\/names\.c:.* solve_record_ref
