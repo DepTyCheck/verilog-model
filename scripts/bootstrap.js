@@ -78,7 +78,7 @@ function main() {
 					'--files-dir',
 					'../dataset/files',
 					'--found-issues-dir',
-					'../dataset/found_issues',
+					'./found_issues',
 					'--legacy-stats-csv',
 					'../dataset/legacy_stats.csv',
 					'--output',

@@ -6,6 +6,7 @@ src/lib/generated/errors-data.ts
 .vscode
 
 node_modules
+__pycache__
 
 # Output
 .output
