@@ -1,4 +1,4 @@
-list: issues
+list: controversial
 stage: synthesis
 profile: sv
 target: verilator
