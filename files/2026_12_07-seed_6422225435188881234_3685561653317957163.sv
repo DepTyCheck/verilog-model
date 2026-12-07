@@ -1,0 +1,14 @@
+// Seed: 6422225435188881234,3685561653317957163
+
+module odo (inout supply0 logic [1:4][3:0] yyq, output logic [0:1][4:2] g [0:4], output tri0 logic [3:0][1:0][3:1][3:0] lqjwspecie [0:1][3:1][4:1][3:4]);
+  // Single-driven assignments
+  assign g = g;
+  
+  // Multi-driven assignments
+  assign lqjwspecie = '{'{'{'{'b0z1011zz00xxxz1001zx01zzz1x01z111xz0z1x1x1zx1zz01110100zz1zz111z0zxzxzxxx101z0z01xzz1z11z1zzxzx0,'b1x},'{'bz1z0x,'b111x0},'{'bz10100zz0zz1x11z0111z0zx1z0zx1xzz1zzzx010xzzzxx0x0z1x0zzzxz1xx0zxzzz10z1z0x11xx0110xx1x1zz1z101x,'b10xz000xxzzxzxxxzxzx11zxz110010xxx0zxzxz101x10z0xzxx1xz01zz01zz1xxxzzxzxxx0xz10101z00xx1z1x1xx1x},'{'b0zxzx,'b11xz0}},'{'{'b0,'bxx0z1},'{'bz010zx1x01x0zx101xxxz1z0xx110xx1z101z00z0zzz0z0xz11100101x010zz00z11xz1z110111x11zxz1xzx0xxx11z0,'bx1z00},'{'bx01,'b0zxxz},'{'bzxzz10z000zx00001x0101z0x00z1xxz010010xx1z0xz111x100zx01001x1xx1x0z110111xx000z010x10x0x1xzxxx00,'b01xx}},'{'{'b0x0x11xx000xzz0xz1zzz1zz11zz00z11xzxz1zz11x0z1xxx1zz0110xxx1z0zxzxx001011zz00xz1z0z110111zzx00xz,'b1z1z1zxxx0xz0x0x0011xx11z10xz1x0xx10z1x0zzxz0xzxx1zzzx1zz11z111zxz1xx0x0z01zxxzz1z1zx101xxzxzz0z},'{'bz1x1010z101z1z10x010z1x00zzxx001zx1x1x1x0xz10x111x100zz0z0z00x11z1z0x11z010x1xx1z010011z000xzzx0,'b10z0x},'{'bz,'bz1zx11111001x0zxx01x11z1xzz1x1010z0111xxzx110zzz10zz0z0xz010zzx101xxzxz0101zz0x0z010z1xxx0z01z0x},'{'b0zxz11zxz1110zx00xzz1z01zz10110z0x01101zz0x1zxz00x11001xzxx10xzz0zxx0x001zzz1zzz0zz1xxxx11101xzx,'bzxzx0011xx00zzzxx0xx1101x01110xz1zxzx01xz10zzxz0z11zzzz01xxxz0z01z0x11xzxxz0x0xxxx0zx01001x0001x}}},'{'{'{'bz11,'b1zxx001xz0zzz111011010zxz1xzz000zxxzxx1zxx0z1000x0xz01z1x1xzz10zx0x0xxzx1z0x10001010x00zzx001xx0},'{'bxx0z0,'bzx0z0},'{'bzz1x0x0xzz00z10xx1zx0xxz0xxx00z1x1010zx01x10110zx0z010z1z00z1111z011zxz1x111z01z010zx1xx10x1xz1z,'b0z},'{'b0100,'b0x1xz01z0z11z00z1x110z000x1xx1z11zzzzxx10zx0xzz1000110xzzzzxx0011xx0z101zzx0z1zz010x0zzzxz10zxz1}},'{'{'b11z,'b11z1zz100z1x0xzx01z11z110x0101z1000x0000x0z00x000z0z0111xz1z01x001x0x10x11z010x011z1zxxzzx100z10},'{'bxxz0zzzzz11z0xxz01zzz10zz1000x00110z1x01x10xxx111x1zxz1x1zzzzx0zxzz001000z1x11x1x100zxzx01111z10,'bx},'{'bx1x00z110zz0xx000100zxz000xzzx0zx0zx10x00x00x00z11x011zxxz01zxzx0xz0xx0xx0zzz0z10z1111zzzzzz11zz,'b0z1zzz100x01zzx111x0x1xz01xz01011z01z10xz0z1x1x0z1z1z1xz0z11001x10xx10z0z0x0011xzx110x1zz01x1x01},'{'b1,'bxx11xxz11x011111z110zz1x0001xxzzzxz1z1zx00001x1x000z11z011zx110zz0xxxx1x01x0x101z100x1z0z1z0zx11}},'{'{'b0zx0z10zx1x0010zxx10z11zxzxx0x1z011zxx0z1z1000zzzzxzz0zz011z101x0x10x1zz1100x1zxxx1zx10x011z0z0x,'bzz0},'{'b11z1,'bxz1xz101100xxx0zx1xxxzzx1xzxzx1x0xzz1xz11z1zx1xxz0x1x0zx0xx001xxxzzx11z101x10zz1z1zxzx0xxz0100x1},'{'bzx10x,'b10zz1xz11xzz1zz110z1001zzx10zxzx010xxz0zz001zx11x1z111x1x00z1z0x1xz100z0xzzz0zz1z01x1xz0x11z1010},'{'b10xzx,'bz00000x0xxzzzz01x1z0xz11z1z1z0xz01x1101zzzx01zx10x01xx1x00x1x1z101x011x00xzx0zz1z10xz01110001zx1}}}};
+  assign lqjwspecie = lqjwspecie;
+endmodule: odo
+
+
+
+// Seed after: 11699836427635470828,3685561653317957163
