@@ -57,7 +57,7 @@ class MDSDistancesReport:
                 dist_matrix[i, j] = dist
                 dist_matrix[j, i] = dist
 
-        mds = MDS(n_components=2, dissimilarity="precomputed", random_state=42)
+        mds = MDS(n_components=2, metric="precomputed", random_state=42)
         coords = mds.fit_transform(dist_matrix)
         if coords is None:
             get_logger().error("MDS failed.")

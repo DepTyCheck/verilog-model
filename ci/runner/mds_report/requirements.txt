@@ -1,5 +1,5 @@
 plotly
-scikit-learn
+scikit-learn>=1.8
 numpy
 textdistance
 pyyaml

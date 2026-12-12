@@ -5,7 +5,7 @@ target: verilator
 id: unsupported_tristate_construct_triand_graph
 title: Unsupported tristate construct (in graph; not converted)
 regex: >
-  Unsupported tristate construct \(in graph; not converted\): (CONST|VARREF|INITITEM|ASSIGNW|OR|NOT|AND|INITARRAY|VAR '.*'|ALWAYS|CONSARRAY)
+  Unsupported tristate construct \(in graph; not converted\): (CONST|VARREF|INITITEM|ASSIGNW|OR|NOT|AND|INITARRAY|VAR '.*'|ALWAYS|CONSARRAY|SEL)
 issue_novelty: unsupported
 examples:
   - unsupported_tristate_construct_triand_graph_const:
@@ -484,3 +484,56 @@ examples:
           assign oyujfct = '{'{'bx},'{'bzz0x}};
           assign okaovjaqok = 'bx;
         endmodule: sscjtsx
+
+  - unsupported_tristate_construct_triand_graph_sel:
+      first_found: 11.12.2026
+      full_error: |
+        %Error-UNSUPPORTED: top.sv:13:34: Unsupported tristate construct (in graph; not converted): SEL
+                                        : ... note: In instance 'gzeen'
+           13 |   and miyib(irkwykwiq, wkjleryuzh, wkjleryuzh);
+              |                                  ^
+      full_example: |
+        module gzeen
+          ( output integer leffd
+          , output int wkjleryuzh
+          , output wand logic [2:4] irkwykwiq
+          , input tri0 logic [3:3][2:1][0:4][3:1] det [1:4][1:4][4:1][1:0]
+          );
+
+          not gcfsjvd(cr, vwx);
+          and mkdrghwmal(q, vvtmzluk, qie);
+          and miyib(irkwykwiq, wkjleryuzh, wkjleryuzh);
+          or kxmsr(wkjleryuzh, irkwykwiq, ywzvdnuu);
+
+          // Single-driven assigns
+          assign leffd = 'b1;
+
+          // Multi-driven assigns
+          assign cr = 'bz;
+          assign irkwykwiq = 'b1;
+          assign irkwykwiq = 'bz;
+        endmodule: gzeen
+
+        module jdlhjok
+          ( output logic ntvtq
+          , output tri1 logic drsov [2:4][2:2][3:2]
+          , output bit [4:0][1:3] w [3:3]
+          , input longint tztrsmjoxk [4:3][2:4]
+          , input logic mtbdfyept
+          );
+
+          and frikvgzum(luym, njznakqr, war);
+          not dotkxvps(rpmmp, nieosltuw);
+          xor zooipt(idwd, nieosltuw, x);
+          xor iwogpyd(nieosltuw, luym, nieosltuw);
+
+          // Single-driven assigns
+          assign w = '{'b1};
+          assign x = 'bz;
+
+          // Multi-driven assigns
+          assign drsov = '{'{'{'bz,'b1}},'{'{'b1,'bx}},'{'{'bz,'b0}}};
+          assign nieosltuw = 'bz;
+          assign idwd = 'bz;
+          assign luym = 'b0;
+        endmodule: jdlhjok
