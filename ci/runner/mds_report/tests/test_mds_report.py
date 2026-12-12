@@ -3,9 +3,7 @@
 import os
 import tempfile
 import unittest
-from unittest.mock import MagicMock, patch
 
-import numpy as np
 from common.error_types import MatchingMode
 from common.ignored_errors_list import IgnoredErrorsList
 from mds_report.mds_distances_report import MDSDistancesReport
@@ -31,14 +29,7 @@ class TestMDSDistancesReport(unittest.TestCase):
         report.save(out)
         self.assertFalse(os.path.exists(out))
 
-    @patch("mds_report.mds_distances_report.MDS")
-    @patch("mds_report.mds_distances_report.LZMANCD")
-    def test_save_creates_html_file(self, mock_lzma, mock_mds):
-        mock_lzma.return_value.distance.return_value = 0.5
-        mock_mds_instance = MagicMock()
-        mock_mds_instance.fit_transform.return_value = np.array([[0, 0], [1, 1], [2, 2]])
-        mock_mds.return_value = mock_mds_instance
-
+    def test_save_creates_html_file(self):
         report = MDSDistancesReport(
             new_errors=[
                 UnknownErrorEntry("a.sv", "error A"),
@@ -55,7 +46,8 @@ class TestMDSDistancesReport(unittest.TestCase):
             self.assertTrue(os.path.exists(out))
             with open(out, encoding="utf-8") as fh:
                 content = fh.read()
-            self.assertGreater(len(content), 0)
+            self.assertIn("New errors", content)
+            self.assertIn("Known errors", content)
         finally:
             if os.path.exists(out):
                 os.unlink(out)
