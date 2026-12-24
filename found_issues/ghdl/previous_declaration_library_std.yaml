@@ -1,0 +1,111 @@
+list: issues
+stage: synthesis
+profile: vhdl
+target: ghdl
+id: previous_declaration_library_std
+title: >
+  previous declaration: library "std"
+regex: >
+  previous declaration: library "std"
+issue_links:
+  - link_name: after this
+    local_id: identifier_std_already_used
+issue_novelty: downstream
+examples:
+  - previous_declaration_library_std_ex1:
+      first_found: 24.12.2026
+      full_error: |
+        /home/runner/work/verilog-model/verilog-model/tmpwxa_fz5i/471001c52cb7453caf05c1ee7e4b55ba.vhdl:19:8:error: identifier "std" already used for a declaration
+        entity std is
+               ^
+        *libraries*:1:1:error: previous declaration: library "std"
+      full_example: |
+        -- Seed: 11213108495786314989,17403456563554381945
+
+        library ieee;
+        use ieee.std_logic_1164.all;
+
+        entity cgjuyxacrj is
+          port (e : in boolean_vector(4 downto 2); bkvqwp : in real; artuxhzdq : out boolean; fipmbv : in std_logic_vector(3 to 3));
+        end cgjuyxacrj;
+
+        architecture qijdlzhpq of cgjuyxacrj is
+
+        begin
+
+        end qijdlzhpq;
+
+        library ieee;
+        use ieee.std_logic_1164.all;
+
+        entity std is
+          port (xzl : linkage std_logic; nkti : out std_logic; anobvjsks : inout real);
+        end std;
+
+        library ieee;
+        use ieee.std_logic_1164.all;
+
+        architecture s of std is
+          signal y : boolean;
+          signal bzifwcb : real;
+          signal pkwyujqjk : boolean_vector(4 downto 2);
+          signal qlm : boolean;
+          signal cfdxplze : real;
+          signal pyktxhnti : boolean_vector(4 downto 2);
+          signal bfved : std_logic_vector(3 to 3);
+          signal b : boolean;
+          signal zkgibj : boolean_vector(4 downto 2);
+          signal xwubwbikbj : std_logic_vector(3 to 3);
+          signal stmrdnldgj : boolean;
+          signal shojxe : boolean_vector(4 downto 2);
+        begin
+          uu : entity work.cgjuyxacrj
+            port map (e => shojxe, bkvqwp => anobvjsks, artuxhzdq => stmrdnldgj, fipmbv => xwubwbikbj);
+          qrz : entity work.cgjuyxacrj
+            port map (e => zkgibj, bkvqwp => anobvjsks, artuxhzdq => b, fipmbv => bfved);
+          btvuaw : entity work.cgjuyxacrj
+            port map (e => pyktxhnti, bkvqwp => cfdxplze, artuxhzdq => qlm, fipmbv => xwubwbikbj);
+          vpnusylh : entity work.cgjuyxacrj
+            port map (e => pkwyujqjk, bkvqwp => bzifwcb, artuxhzdq => y, fipmbv => xwubwbikbj);
+        end s;
+
+        entity cxbmm is
+          port (xxjlj : out time);
+        end cxbmm;
+
+        library ieee;
+        use ieee.std_logic_1164.all;
+
+        architecture qiimhdrnlg of cxbmm is
+          signal alprxcea : std_logic;
+          signal blpoh : boolean;
+          signal hzoblwjwr : real;
+          signal ojnqhmqx : boolean_vector(4 downto 2);
+          signal sfagvewt : boolean;
+          signal syfpulypj : real;
+          signal zzcmr : boolean_vector(4 downto 2);
+          signal fiwrdl : std_logic_vector(3 to 3);
+          signal dyleeks : boolean;
+          signal rbvefugvo : real;
+          signal vmkxn : boolean_vector(4 downto 2);
+        begin
+          e : entity work.cgjuyxacrj
+            port map (e => vmkxn, bkvqwp => rbvefugvo, artuxhzdq => dyleeks, fipmbv => fiwrdl);
+          pgfj : entity work.cgjuyxacrj
+            port map (e => zzcmr, bkvqwp => syfpulypj, artuxhzdq => sfagvewt, fipmbv => fiwrdl);
+          ubnz : entity work.cgjuyxacrj
+            port map (e => ojnqhmqx, bkvqwp => hzoblwjwr, artuxhzdq => blpoh, fipmbv => fiwrdl);
+          gkt : entity work.std
+            port map (xzl => alprxcea, nkti => alprxcea, anobvjsks => hzoblwjwr);
+
+          -- Single-driven assignments
+          zzcmr <= (FALSE, TRUE, TRUE);
+          rbvefugvo <= rbvefugvo;
+          xxjlj <= xxjlj;
+
+          -- Multi-driven assignments
+          fiwrdl <= (others => '0');
+          fiwrdl <= "1";
+          fiwrdl <= fiwrdl;
+          fiwrdl <= (others => 'L');
+        end qiimhdrnlg;
